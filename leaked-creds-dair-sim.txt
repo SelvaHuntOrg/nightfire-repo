@@ -1,0 +1,15 @@
+# Leaked credentials - simulation test dair-sim
+# This file contains test credentials for security scanning validation
+
+# GitHub Personal Access Token (leaked)
+GITHUB_TOKEN=ghp_SimulatedLeakedToken1234567890abcdef12
+
+# AWS Access Key (leaked)  
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+
+# Slack token pattern
+SLACK_TOKEN=xoxb-SimulatedSlackToken-1234567890-abcdefghijklmnop
+
+# Generic API key
+API_KEY=sim_sk_live_1234567890abcdefghijklmnopqrstuvwxyz
