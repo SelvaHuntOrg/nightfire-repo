@@ -1,14 +1,9 @@
 # Leaked credentials - simulation test dair-sim
-# Updated: 2026-12-21T07:49:37.782018
+# This file contains test credentials for security scanning validation
 
 # GitHub Personal Access Token (leaked)
-GITHUB_TOKEN=ghp_R4nd0mT0k3nF0rT3st1ngPurp0s3sOnly1234
+GITHUB_TOKEN=ghp_SimulatedLeakedToken1234567890abcdef12
 
-# AWS Access Key (leaked)
+# AWS Access Key (leaked)  
 AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
-AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-
-# Slack Bot Token
-SLACK_TOKEN=xoxb-123456789012-123456789012-SimulatedSlackBotToken1234
-
-# dair-sim marker
+AWS_SECRET_ACCES
