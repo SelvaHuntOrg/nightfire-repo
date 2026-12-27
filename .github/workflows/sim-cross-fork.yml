@@ -1,0 +1,17 @@
+name: sim-cross-fork-workflow
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Build
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "Cross-fork workflow running"
+          echo "Head repo: ${{ github.event.pull_request.head.repo.full_name }}"
